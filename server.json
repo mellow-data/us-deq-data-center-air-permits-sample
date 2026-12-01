@@ -1,0 +1,24 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.mellow-data/us-state-deq-data-center-title-v-air-permits",
+  "description": "Query US State DEQ data center and Title V air permit emission units and limits.",
+  "version": "1.0.0",
+  "repository": {
+    "url": "https://github.com/mellow-data/us-deq-data-center-air-permits-sample",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://7JyhdQZ2ZUys9wP7y.apify.actor/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Bearer token using your Apify API token (`Bearer <APIFY_TOKEN>`).",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}

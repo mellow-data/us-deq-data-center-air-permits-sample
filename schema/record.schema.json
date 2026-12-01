@@ -1,0 +1,181 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "US State DEQ Data Center & Title V Air Permits Sample Dataset",
+  "type": "object",
+  "properties": {
+    "state": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "title": "State",
+      "description": "Field `state` from us-state-deq-data-center-title-v-air-permits.",
+      "example": "MI"
+    },
+    "agency": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "title": "Agency",
+      "description": "Field `agency` from us-state-deq-data-center-title-v-air-permits.",
+      "example": "MI_EGLE"
+    },
+    "facility_name": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "title": "Facility Name",
+      "description": "Field `facility_name` from us-state-deq-data-center-title-v-air-permits.",
+      "example": "General Motors LLC - Milford Proving Ground"
+    },
+    "permit_number": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "title": "Permit Number",
+      "description": "Field `permit_number` from us-state-deq-data-center-title-v-air-permits.",
+      "example": "MI-ROP-A5262-2021"
+    },
+    "county": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "title": "County",
+      "description": "Field `county` from us-state-deq-data-center-title-v-air-permits.",
+      "example": "OAKLAND"
+    },
+    "city": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "title": "City",
+      "description": "Field `city` from us-state-deq-data-center-title-v-air-permits.",
+      "example": "MILFORD"
+    },
+    "record_type": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "title": "Record Type",
+      "description": "Field `record_type` from us-state-deq-data-center-title-v-air-permits.",
+      "example": "emission_unit"
+    },
+    "permit_type": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "title": "Permit Type",
+      "description": "Field `permit_type` from us-state-deq-data-center-title-v-air-permits.",
+      "example": "Title V ROP"
+    },
+    "effective_date": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "title": "Effective Date",
+      "description": "Field `effective_date` from us-state-deq-data-center-title-v-air-permits.",
+      "example": "2021-04-21"
+    },
+    "expiration_date": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "title": "Expiration Date",
+      "description": "Field `expiration_date` from us-state-deq-data-center-title-v-air-permits.",
+      "example": "2026-04-21"
+    },
+    "unit_id": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "title": "Unit Id",
+      "description": "Field `unit_id` from us-state-deq-data-center-title-v-air-permits.",
+      "example": "EU-DRUPS1"
+    },
+    "equipment_category": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "title": "Equipment Category",
+      "description": "Field `equipment_category` from us-state-deq-data-center-title-v-air-permits.",
+      "example": "emergency_generator"
+    },
+    "unit_description": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "title": "Unit Description",
+      "description": "Field `unit_description` from us-state-deq-data-center-title-v-air-permits.",
+      "example": "Compression Ignition Diesel fueled emergency generator engine located at the New Data Center (Building #136). 3490 kW rating and displacement <10 liters per cylinder. Subject to NESHAP ZZZZ and NSPS IIII."
+    },
+    "capacity_value": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "title": "Capacity Value",
+      "description": "Field `capacity_value` from us-state-deq-data-center-title-v-air-permits.",
+      "example": 3490.0
+    },
+    "capacity_unit": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "title": "Capacity Unit",
+      "description": "Field `capacity_unit` from us-state-deq-data-center-title-v-air-permits.",
+      "example": "kW"
+    },
+    "fuel_type": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "title": "Fuel Type",
+      "description": "Field `fuel_type` from us-state-deq-data-center-title-v-air-permits.",
+      "example": "diesel"
+    },
+    "pollutant_limits_json": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "title": "Pollutant Limits Json",
+      "description": "Field `pollutant_limits_json` from us-state-deq-data-center-title-v-air-permits.",
+      "example": "[]"
+    },
+    "is_data_center": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "title": "Is Data Center",
+      "description": "Field `is_data_center` from us-state-deq-data-center-title-v-air-permits.",
+      "example": 1
+    },
+    "extraction_method": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "title": "Extraction Method",
+      "description": "Field `extraction_method` from us-state-deq-data-center-title-v-air-permits.",
+      "example": "deq_pdf_table_verified"
+    }
+  },
+  "required": [
+    "state"
+  ]
+}
