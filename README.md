@@ -6,7 +6,7 @@
 
 Sample of permitted industrial and data-center emission units extracted from official US State DEQ Title V air permit PDFs with generator capacities plus fuel types and NOx/CO/VOC limits.
 
-This repository contains a **75-row sample** (`data/sample.csv`, `data/sample.parquet`, `data/sample.jsonl`) from the live Mellow Data database (**3,721 records**; query `GET https://api.mellowdata.net/v1/health` for exact live counts).
+This repository contains a **75-row sample** (`data/sample.csv`, `data/sample.parquet`, `data/sample.jsonl`) from the live Mellow Data database (**4,761 records**; query `GET https://api.mellowdata.net/v1/health` for exact live counts).
 
 **Direct REST API & Remote MCP (Mellow Data):** [https://mellowdata.net](https://mellowdata.net) (`https://api.mellowdata.net/v1/deq-permits` | `https://api.mellowdata.net/mcp`)
 
