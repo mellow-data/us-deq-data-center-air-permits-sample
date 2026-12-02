@@ -1,10 +1,16 @@
+<p align="center">
+  <img src="https://mellowdata.net/logo.png" alt="Mellow Data logo" width="72" height="72">
+</p>
+
 # US State DEQ Data Center & Title V Air Permits Sample Dataset
 
 Sample of permitted industrial and data-center emission units extracted from official US State DEQ Title V air permit PDFs with generator capacities plus fuel types and NOx/CO/VOC limits.
 
-This repository contains a **75-row sample** (`data/sample.csv`, `data/sample.parquet`, `data/sample.jsonl`) from the live production database (**3,338 records** as of 2026-12-01).
+This repository contains a **75-row sample** (`data/sample.csv`, `data/sample.parquet`, `data/sample.jsonl`) from the live Mellow Data database (**3,721 records**; query `GET https://api.mellowdata.net/v1/health` for exact live counts).
 
-**Full live API and MCP Server on Apify:** [https://apify.com/mellowbot/us-state-deq-data-center-title-v-air-permits](https://apify.com/mellowbot/us-state-deq-data-center-title-v-air-permits) ($28 / 1,000 records)
+**Direct REST API & Remote MCP (Mellow Data):** [https://mellowdata.net](https://mellowdata.net) (`https://api.mellowdata.net/v1/deq-permits` | `https://api.mellowdata.net/mcp`)
+
+**Apify Store Actor:** [https://apify.com/mellowbot/us-state-deq-data-center-title-v-air-permits](https://apify.com/mellowbot/us-state-deq-data-center-title-v-air-permits) ($28 / 1,000 records)
 
 ## Common Use Cases
 
@@ -77,3 +83,7 @@ curl -X POST "https://7JyhdQZ2ZUys9wP7y.apify.actor/query" \
 - Apify Store Actor & Interactive Input UI: https://apify.com/mellowbot/us-state-deq-data-center-title-v-air-permits
 - Apify LLM Markdown Spec (for Clay Sculptor / agents): https://apify.com/mellowbot/us-state-deq-data-center-title-v-air-permits.md
 - Apify MCP Server Registry: https://mcp.apify.com?tools=mellowbot/us-state-deq-data-center-title-v-air-permits
+- Mellow Data Portal & Direct API Keys: https://mellowdata.net
+- Direct Edge REST Endpoint: `https://api.mellowdata.net/v1/deq-permits` (health: `https://api.mellowdata.net/v1/health`)
+- Direct Remote MCP Endpoint: `https://api.mellowdata.net/mcp`
+- Support: `hello@mellowdata.net`
